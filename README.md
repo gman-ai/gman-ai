@@ -12,9 +12,9 @@ Production AI/ML platforms end-to-end. LLM systems with RAG and function-calling
 
 ## What's running here
 
-### [`@gman-ai/dev`](https://www.npmjs.com/package/@gman-ai/dev) — AI agent observability SDK
+### [`@gman-ai/dev`](https://www.npmjs.com/package/@gman-ai/dev) — Telemetry platform for AI-native systems
 
-Multi-tenant, published on npm (9 releases). Transparent local proxy: set `OPENAI_BASE_URL` to `localhost:9000` and every LLM call, retry, and dollar gets captured with no code changes in the consuming agent. Measured proxy overhead: **+0.216 ms**. Gateway forwards to OpenAI, ships telemetry to Postgres, cockpit renders sessions for audit. RLS-enforced tenant isolation; rate-limited at 100 req/min per IP.
+Provider-neutral telemetry routing and observability infrastructure for AI-native systems. Transparent local proxy normalizes calls across OpenAI, Anthropic, and Azure OpenAI; every call, retry, and dollar captured with no code changes in the consuming agent. Measured proxy overhead: **+0.216 ms**. Schema enforced on the wire; RLS-isolated multi-tenant ingest; rate-limited at 100 req/min per IP. Published as `@gman-ai/dev` on npm.
 
 Live cockpit and public sanitized demo at [getmyagentnow.com/demo](https://getmyagentnow.com/demo).
 
@@ -32,7 +32,7 @@ Output at [@gman_ai](https://twitter.com/gman_ai).
 
 ## The thesis
 
-GMAN is the observability platform. The trading systems and social-agent are the workloads. I dogfood the platform on real production agents I run myself. The loop closes — and the page at [getmyagentnow.com/demo](https://getmyagentnow.com/demo) shows it running.
+GMAN is the telemetry platform. The trading systems and social-agent are the workloads. I dogfood the platform on real production agents I run myself. The loop closes — and the page at [getmyagentnow.com/demo](https://getmyagentnow.com/demo) shows it running.
 
 ## Reach
 
