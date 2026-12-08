@@ -35,6 +35,7 @@ npx -y @gman-ai/recorder init
 
 ### Shipped in the open
 <!-- shipped starts -->
+- [recorder: design decisions doc](https://github.com/getmyagentnow/recorder/pull/15) · recorder · 2026-12-08
 - [`last` shows exit codes and whether checks ran after the last edit](https://github.com/getmyagentnow/recorder/pull/14) · recorder · 2026-12-08
 - [recorder: release 0.2.0](https://github.com/getmyagentnow/recorder/pull/13) · recorder · 2026-12-08
 - [record exit codes, command category and repository ids](https://github.com/getmyagentnow/recorder/pull/12) · recorder · 2026-12-08
@@ -42,7 +43,6 @@ npx -y @gman-ai/recorder init
 - [release: wait up to 10 minutes for npm to serve a new version](https://github.com/getmyagentnow/recorder/pull/10) · recorder · 2026-12-07
 - [release: pass the tarball to npm publish as an absolute path](https://github.com/getmyagentnow/recorder/pull/9) · recorder · 2026-12-07
 - [recorder: pre-publish fixes (managed settings, status link, Postgres cache tokens, README)](https://github.com/getmyagentnow/recorder/pull/8) · recorder · 2026-12-07
-- [recorder: stop dropping tool-call telemetry that arrives after the hook](https://github.com/getmyagentnow/recorder/pull/7) · recorder · 2026-12-07
 <!-- shipped ends -->
 
 </td></tr></table>
