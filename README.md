@@ -1,5 +1,5 @@
-Founder of [GMAN](https://getmyagentnow.com). I build observability for AI agents and the production data systems
-underneath them, end to end: capture, privacy, delivery, storage and product. Portland, OR · [udayx.com](https://udayx.com) · [@gman_ai](https://x.com/gman_ai)
+I build observability for AI agents and the production data systems underneath them, end to end: capture,
+privacy, delivery, storage and product. Currently building [GMAN](https://getmyagentnow.com). Portland, OR · [udayx.com](https://udayx.com) · [@gman_ai](https://x.com/gman_ai)
 
 ### Building: the GMAN recorder
 
