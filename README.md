@@ -27,6 +27,7 @@ npx -y @gman-ai/recorder init
 
 ### Recent releases
 <!-- releases starts -->
+- [@gman-ai/recorder 0.3.0](https://www.npmjs.com/package/@gman-ai/recorder/v/0.3.0) · 2026-12-17
 - [@gman-ai/recorder 0.2.1](https://www.npmjs.com/package/@gman-ai/recorder/v/0.2.1) · 2026-12-17
 - [@gman-ai/recorder 0.2.0](https://www.npmjs.com/package/@gman-ai/recorder/v/0.2.0) · 2026-12-08
 - [@gman-ai/recorder 0.1.0](https://www.npmjs.com/package/@gman-ai/recorder/v/0.1.0) · 2026-12-07
@@ -36,6 +37,7 @@ npx -y @gman-ai/recorder init
 
 ### Shipped in the open
 <!-- shipped starts -->
+- [recorder: release 0.3.0](https://github.com/getmyagentnow/recorder/pull/17) · recorder · 2026-12-17
 - [recorder: release 0.2.1](https://github.com/getmyagentnow/recorder/pull/16) · recorder · 2026-12-17
 - [recorder: design decisions doc](https://github.com/getmyagentnow/recorder/pull/15) · recorder · 2026-12-08
 - [`last` shows exit codes and whether checks ran after the last edit](https://github.com/getmyagentnow/recorder/pull/14) · recorder · 2026-12-08
@@ -43,7 +45,6 @@ npx -y @gman-ai/recorder init
 - [record exit codes, command category and repository ids](https://github.com/getmyagentnow/recorder/pull/12) · recorder · 2026-12-08
 - [recorder: `last` receipt and plain doctor output](https://github.com/getmyagentnow/recorder/pull/11) · recorder · 2026-12-08
 - [release: wait up to 10 minutes for npm to serve a new version](https://github.com/getmyagentnow/recorder/pull/10) · recorder · 2026-12-07
-- [release: pass the tarball to npm publish as an absolute path](https://github.com/getmyagentnow/recorder/pull/9) · recorder · 2026-12-07
 <!-- shipped ends -->
 
 </td></tr></table>
